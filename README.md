@@ -58,6 +58,7 @@ python particle_video.py model.glb --preview
 | `--glow` | `1.0` | 辉光强度 |
 | `--recolor` | 关 | 忽略素材原色，改用渐变色 |
 | `--xray` | 关 | 半透明效果 |
+| `--lang` | 跟随系统 | 提示和帮助的语言：`zh` 或 `en` |
 
 模型没有正对镜头时，在文件名后加角度，例如 `cow.obj@180`。全部参数见 `python particle_video.py -h`。
 

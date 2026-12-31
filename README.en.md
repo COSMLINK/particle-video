@@ -64,10 +64,11 @@ Images become a flat layer with slight relief, so they sway instead of turning a
 | `--font` | auto | Font file for text sources |
 | `--seed` | `7` | Random seed |
 | `--preview` | off | Saves preview PNGs instead of a video |
+| `--lang` | system | Message language: `en` or `zh` |
 
 If a model faces away from the camera, add an angle after its file name, for example `cow.obj@180`.
 
-The script's built-in help and messages are in Chinese; the table above covers every option.
+Help and messages appear in English or Chinese, following your system language. Use `--lang en` or `--lang zh` to choose.
 
 ## How it works
 
