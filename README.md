@@ -1,8 +1,8 @@
 # particle-video
 
-把任意 3D 模型、图片或文字变成粒子动画视频（MP4）。粒子从下到上逐层汇聚成形，多个素材之间依次变形。纯 CPU 渲染，不需要独立显卡。
+**简体中文** | [English](README.en.md)
 
-*Turn any 3D model, image or text into a particle animation video. CPU only.*
+把任意 3D 模型、图片或文字变成粒子动画视频（MP4）。粒子从下到上逐层汇聚成形，多个素材之间依次变形。纯 CPU 渲染，不需要独立显卡。
 
 ![demo](demo.gif)
 
