@@ -1,0 +1,6 @@
+numpy
+pillow
+opencv-python
+trimesh
+scipy
+imageio-ffmpeg
